@@ -1,0 +1,6 @@
+google-genai>=1.5.0
+pymupdf>=1.25.0
+chromadb>=0.6.0
+langchain-text-splitters>=0.3.5
+streamlit>=1.41.0
+python-dotenv>=1.0.1
